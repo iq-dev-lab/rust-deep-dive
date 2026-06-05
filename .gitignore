@@ -1,0 +1,58 @@
+# Cargo / Rust
+/target/
+**/target/
+**/*.rs.bk
+Cargo.lock          # 라이브러리(crate)의 경우. 바이너리면 커밋하세요.
+*.pdb
+
+# rustc 캐시
+.cargo/
+.rustup/
+
+# Criterion 벤치 결과
+/criterion/
+**/criterion/
+
+# Flamegraph
+flamegraph.svg
+perf.data
+perf.data.old
+
+# miri / asm 산출물
+*.s
+*.ll
+
+# IntelliJ IDEA / RustRover
+.idea/
+*.iml
+*.iws
+*.ipr
+.idea_modules/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# rust-analyzer
+rust-project.json
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Temp
+*.tmp
+*.swp
+*.bak
+*~
